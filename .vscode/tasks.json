@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Render OpenSCAD Image",
+      "type": "shell",
+      "command": "openscad",
+      "args": [
+        "--imgsize=1920,1080",
+        "--colorscheme=Tomorrow Night",
+        "-o",
+        "${fileDirname}/${fileBasenameNoExtension}.png",
+        "${file}"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
